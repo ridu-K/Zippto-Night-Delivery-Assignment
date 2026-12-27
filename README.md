@@ -2,8 +2,8 @@
 
 **No, not as run today.** Night orders lose Rs 21.52 each, against a gain of Rs 97.17 by day. Free delivery lifted night orders per user by 14.85%, but the lift faded to zero by week 8 and night margin per user fell 31%.
 
-- **Dashboard:** ADD YOUR STREAMLIT LINK HERE
-- **Report and CFO memo:** ADD YOUR PUBLIC LINK HERE
+- **Dashboard:** https://zippto-night-delivery-assignment-bpahmfv6vjeflfo4t6jjq8.streamlit.app/
+- **Report and CFO memo:** https://docs.google.com/document/d/1FMLB-AC5ypxoQQKsC7-3gCfDpN0tCUoqFCetkKsSlH0/edit?usp=sharing
 - **12 answers with queries:** [outputs/answers.md](outputs/answers.md)
 
 ## Run it
